@@ -1,4 +1,4 @@
-CREATE TABLE distressed_portfolio (
+CREATE TABLE test_distressed_portfolio (
 client_id SERIAL PRIMARY KEY,
 tax_number VARCHAR(20),
 full_name VARCHAR(255),
@@ -13,5 +13,5 @@ principal_amount DECIMAL(15, 2),
 interest_amount DECIMAL(15, 2),
 overdue_days INTEGER,
 last_payment_date DATE,
-loan_issue_date DATE,
-)
+loan_issue_date DATE
+);
